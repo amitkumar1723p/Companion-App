@@ -1,0 +1,44 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Splash.tsx"
+    },
+    {
+      "path": "/login",
+      "src": "src/pages/Login.tsx"
+    },
+    {
+      "path": "/otp",
+      "src": "src/pages/Otp.tsx"
+    },
+    {
+      "path": "/main/*",
+      "src": "src/pages/MainLayout.tsx"
+    },
+    {
+      "path": "/companion/:id",
+      "src": "src/pages/CompanionDetail.tsx"
+    },
+    {
+      "path": "/session/chat/:id",
+      "src": "src/pages/sessions/ChatSession.tsx"
+    },
+    {
+      "path": "/session/voice/:id",
+      "src": "src/pages/sessions/VoiceSession.tsx"
+    },
+    {
+      "path": "/session/video/:id",
+      "src": "src/pages/sessions/VideoSession.tsx"
+    }
+  ],
+  "components": [
+    {"name": "MobileFrame", "src": "src/components/layout/MobileFrame.tsx"},
+    {"name": "BottomNav", "src": "src/components/layout/BottomNav.tsx"},
+    {"name": "CompanionCard", "src": "src/components/CompanionCard.tsx"},
+    {"name": "BookingModal", "src": "src/components/BookingModal.tsx"},
+    {"name": "FilterDrawer", "src": "src/components/FilterDrawer.tsx"},
+    {"name": "RatingModal", "src": "src/components/RatingModal.tsx"}
+  ]
+}
